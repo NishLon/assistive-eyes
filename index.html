@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistive Eyes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="login-container">
+        <div class="logo-icon">
+            <i class="fa-solid fa-eye"></i>
+        </div>
+        <div class="login-title">Assistive Eyes</div>
+        <div class="login-sub">ADMIN ACCESS</div>
+        <div class="login-box" id="loginBox">
+            <form id="loginForm" novalidate>
+                <div class="field">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" placeholder="Enter admin username" autocomplete="username">
+                    <div class="err-msg" id="unErr"></div>
+                </div>
+                <div class="field">
+                    <label for="password">Password</label>
+                    <div class="input-wrap">
+                        <input type="password" id="password" placeholder="Enter password" autocomplete="current-password">
+                        <button class="toggle-pw" id="togglePw" type="button" title="Show/hide password">
+                            <i class="fa-solid fa-eye" id="eyeIcon"></i>
+                        </button>
+                    </div>
+                    <div class="err-msg" id="pwErr"></div>
+                </div>
+                <button type="submit" id="loginBtn">
+                    <span id="btnText">Access Dashboard</span>
+                </button>
+                <div class="success-msg" id="successMsg"></div>
+            </form>
+        </div>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>
